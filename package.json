@@ -1,0 +1,12 @@
+{
+  "name": "rk7s-completo",
+  "version": "1.0.0",
+  "description": "Bot completo - rk7s sensi | Copyright © rk7sdev",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3"
+  }
+}
